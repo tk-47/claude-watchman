@@ -46,7 +46,7 @@ from inside it — it fetches the project file-by-file from a manifest into that
 Use the `bash -c "$(...)"` form so the prompts keep your terminal:
 
 ```bash
-mkdir watchman && cd watchman && bash -c "$(curl -fsSL https://raw.githubusercontent.com/odysseyalive/claude-watchman/main/install.sh)"
+mkdir watchman && cd watchman && bash -c "$(curl -fsSL https://raw.githubusercontent.com/tk-47/claude-watchman/main/install.sh)"
 ```
 
 Run it as root on Linux. On macOS, run it as your normal user — root is not recommended; macOS Unified Log access requires **Full Disk Access** granted to your terminal in System Settings > Privacy & Security, not root privileges. It detects your platform and profile, installs dependencies, sets up the journal and config, and generates the Claude permission allowlist. Every privileged step asks first. **The same command installs and updates** — see Updating.
